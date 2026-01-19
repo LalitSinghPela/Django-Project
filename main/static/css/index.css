@@ -1,0 +1,23 @@
+/*ul{
+	background-color: green;
+}*/
+.container-fluid a {
+	color: black;
+	font-weight: bold;
+}
+
+.navbar{
+	background-color: blue;
+}
+form button {
+	color: black;
+}
+.about{
+	background-color: pink;
+}
+.services{
+	background-color: wheat;
+}
+.contact{
+	background-color: pink;
+}

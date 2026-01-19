@@ -1,0 +1,34 @@
+.col .card img{
+	height: 200px;
+	/*width: 200px;*/
+}
+/*.blue h2{
+	left: 969px;
+    position: absolute;
+    top: 193px;
+}
+*/
+/*body{
+	background-color: lightseagreen;
+}*/
+.cont img{
+	width: 800px;
+    height: 200px;
+}
+.cont h2{
+	left: 969px;
+    position: absolute;
+    top: 193px;
+}
+/*.phoneno,.name{
+	height: 400px;
+}*/
+form input{
+	width: 81.5vw;
+}
+/*.gamer{
+	color: red;
+}*/
+.discription{
+	height: 20px;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>trial</title>
+	<style type="text/css">
+		body{
+			/*background-color:gray;*/
+		}
+	</style>
+	<script type="text/javascript">
+// 		var body = document.body,html = document.documentElement;
+
+// var Width = Math.max( body.scrollWidth, body.offsetWidth, 
+//                        html.clientWidth, html.scrollWidth, html.offsetWidth );
+// console.log(Width);
+// $("#div1").remove();
+		function dele(){
+			var checks=document.getElementById("check")
+			checks.parentNode.removeChild(checks);
+			console.log("checking..")
+		}
+    // if(width<600){
+    // 	var checks=document.getElementById("check")
+    // 	checks.parentNode.removeChild(checks);
+    // }
+	</script>
+</head>
+<body>
+	<div id="div1">HEo is hero</div>
+   <h1 id="tag">This is h1 tag</h1>
+   <input type="submit" name="click" onclick="dele()">
+      <h2 id="check" >this is h2 tag check</h2>
+</body>
+</html>

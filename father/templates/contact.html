@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{%load static%}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+{%block title%}{%endblock title%}
+<link rel="stylesheet" type="text/css" href="{% static 'css/index.css' %}">
+<link rel="stylesheet" type="text/css" href="{% static 'css/contact.css' %}">
+{%block body%}
+
+<div class="box ">
+	<h1>Your identification</h1>
+	<div class="name it">
+		  <label for="name" class="name">Name</label><br>
+          <input type="text" id="name" class="name"  placeholder="Enter your name">
+	</div>
+	<div class="email it ">
+		  <label for="email" class="email">Email</label><br>
+          <input type="text" id="email" class="email"  placeholder="Enter your email">
+	</div>
+	<div class="phone it">
+		  <label for="phone" class="phone">Phone</label><br>
+          <input type="text" id="phone" class="phone"  placeholder="Enter your phone">
+	</div>
+	<div class="Description it">
+		  <label for="Description" class="Description">Description</label><br>
+          <textarea class="Description" id="Description" rows="5"></textarea>
+	</div>
+   <button>Submit</button>
+
+</div>
+<div class="contact-container">
+	<div class="contact-details">
+		<h1>Contacts Information</h1
+{%endblock body %}

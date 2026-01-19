@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{%load static%}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+{%block title%}docs{%endblock title%}
+<link rel="stylesheet" type="text/css" href="{% static 'css/index.css' %}">
+{%block body%}
+<div style="background-color:gainsboro ;" class="docs-body">
+	<div class="docs-bar">
+		<h1>CodeTheTech</h1>
+		<div class="docs-buy">
+			<h3 style="margin-left:20px ;">Unlimited Packages</h3>
+			<button>Buy</button>
+		</div>
+	</div>
+<div class="space">
+	
+</div>
+<div class="docs-container">
+	<div class="left">
+	<a href="#Introduction">Introduction</a>
+	<a href="#About">About</a>
+	<a href="#Services">Services</a>
+	<a href="#Memories">Memories</a>
+	<a href="#Copyright">Copyright</a>
+	<a href="#Courses">Courses</a>
+	<a href="#Documentation">Documentation</a>
+	</div>
+	<div class="center"></div>
+	<div class="right">
+		<h1 id="Introduction">Introduction</h1>
+		<p>In type annotations you can now use built-in collection types such as list and dict as generic types instead of importing the corresponding capitalized types (e.g. List or Dict) from typing. Some other types in the standard library are also now generic, for example queue.Queue.</p>
+		<h1>About</h1>
+		<p>These documents are generated from reStructuredText sources by Sphinx, a document processor specifically written for the Python documentation.
+
+Development of the documentation and its toolchain is an entirely volunteer effort, just like Python itself. If you want to contribute, please take a look at the Dealing with Bugs page for information on how to do so. New volunteers are always welcome!
+
+Many thanks go to:
+•Fred L. Drake, Jr., the creator of the original Python documentation toolset and writer of much of the content;
+•the Docutils project for creating reStructuredText and the Docutils suite;
+•Fredrik Lundh for his Alternative Python Reference project from which Sphinx got many good ideas.This style of access is clear, concise, and convenient. The use of iterators pervades and unifies Python. Behind the scenes, the for statement calls iter() on the container object. The function returns an iterator object that defines the method __next__() which accesses elements in the container one at a time. When there are no more elements, __next__() raises a StopIteration exception which tells the for loop to terminate. You can call the __next__() method using the next() built-in function; this example shows how it all works:
+</p>
+<h1 id="Services">Services</h1>
+<p>This style of access is clear, concise, and convenient. The use of iterators pervades and unifies Python. Behind the scenes, the for statement calls iter() on the container object. The function returns an iterator object that defines the method __next__() which accesses elements in the container one at a time. When there are no more elements, __next__() raises a StopIteration exception which tells the for loop to terminate. You can call the __next__() method using the next() built-in function; this example shows how it all works:Development of the documentation and its toolchain is an entirely volunteer effort, just like Python itself. If you want to contribute, please take a look at the Dealing with Bugs page for information on how to do so. New volunteers are always welcome!
+
+Many thanks go to:
+•Fred L. Drake, Jr., the creator of the original Python documentation toolset and writer of much of the content;
+•the Docutils project for creating reStructuredText and the Docutils suite;
+•Fredrik Lundh for his Alternative Python Reference project from which Sphinx got many good ideas.This style of access is clear, concise, and convenient. The use of iterators pervades and unifies Python. Behind the scenes, the for statement calls iter() on the container object. The function returns an iterator object that defines the method __next__() which accesses elements in the container one at a time. When there are no more elements, __next__() raises a StopIteration exception which tells the for loop to terminate. You can call the __next__() method using the next() built-in function; this example shows how it all works:</p>
+<div class="memo">
+	<h1 id="Memories">Memories</h1>
+        <img src="/static/images.jpg">
+        <img src="/static/brother.jpg">
+        <img src="/static/stock.jpg">
+    <h1 id="Copyright">Copyright</h1>
+</div>
+
+<p> Logo  
+Previous topic
+
+Dealing with Bugs
+
+Next topic
+
+History and License
+
+This Page
+Report a Bug
+Show Source  
+python logo
+
+Copyright
+
+Python and this documentation is:
+
+Copyright © 2001-2021 Python Software Foundation. All rights reserved.
+
+Copyright © 2000 BeOpen.com. All rights reserved.
+
+Copyright © 1995-2000 Corporation for National Research Initiatives. All rights reserved.
+
+Copyright © 1991-1995 Stichting Mathematisch Centrum. All rights reserved.
+</p>
+<h1 id="Courses">Courses</h1>
+<p>PEP 584, union operators added to dict;
+•PEP 585, type hinting generics in standard collections;
+•PEP 614, relaxed grammar restrictions on decorators.
+
+New built-in features:
+•PEP 616, string methods to remove prefixes and suffixes.
+
+New features in the standard library:
+•PEP 593, flexible function and variable annotations;
+•os.pidfd_open() added that allows process management without races
+</p>
+
+	<h1 id="Documentation">Documentation</h1>
+<p>Python was created in the early 1990s by Guido van Rossum at Stichting Mathematisch Centrum (CWI, see https://www.cwi.nl/) in the Netherlands as a successor of a language called ABC. Guido remains Python’s principal author, although it includes many contributions from others.
+
+In 1995, Guido continued his work on Python at the Corporation for National Research Initiatives (CNRI, see https://www.cnri.reston.va.us/) in Reston, Virginia where he released several versions of the software.
+
+In May 2000, Guido and the Python core development team moved to BeOpen.com to form the BeOpen PythonLabs team. In October of the same year, the PythonLabs team moved to Digital Creations (now Zope Corporation; see https://www.zope.org/). In 2001, the Python Software Foundation (PSF, see https://www.python.org/psf/) was formed, a non-profit organization created specifically to own Python-related Intellectual Property. Zope Corporation is a sponsoring member of the PSF.
+
+All Python releases are Open Source (see https://opensource.org/ for the Open Source Definition). Historically, most, but not all, Python releases have also been GPL-compatible; the table below summarizes the various releases.
+</p>
+
+
+	</div>
+</div>
+</div>
+{%endblock body %}
+
